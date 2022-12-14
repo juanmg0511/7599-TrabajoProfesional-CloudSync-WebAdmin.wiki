@@ -1,4 +1,4 @@
-# FIUBA CloudSync: WebAdmin
+# FIUBA CloudSync: Web Admin
 
 El objetivo de este documento es presentar una guía que detalle los aspectos más importantes del AppServer utilizado en la plataforma FIUBA CloudSync.
 
