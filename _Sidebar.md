@@ -20,8 +20,6 @@
 * [Testing][arq-svr-tst]
 * [Code coverage][arq-svr-cvg]
 * [Estructura del proyecto][arq-svr-str]
-### Bases de datos
-* [Estructura][arq-bd-str]
 ## [Diseño][dsg]
 ### [Servidor Flask][dsg-svr]
 * [API][dsg-svr-api]
@@ -34,12 +32,6 @@
 * [Log de aplicación][dsg-svr-log]
 * [Log de eventos][dsg-svr-log2]
 * [Estadísticas][dsg-svr-sta]
-### Bases de datos
-* [Collections][dsg-db-ccl]
-* [Tipos de documentos][dsg-db-doc]
-### Especificación OpenAPI 3.0
-* [Acceso a especificación][open-api]
-* [Swagger-UI][swagger-ui]
 
 [#]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Home
 [adm]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Administraci%C3%B3n
@@ -62,7 +54,6 @@
 [arq-svr-tst]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Arquitectura:-Servidor-Flask-(testing)
 [arq-svr-cvg]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Arquitectura:-Servidor-Flask-(code-coverage)
 [arq-svr-str]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Arquitectura:-Servidor-Flask-(estructura-del-proyecto)
-[arq-bd-str]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Arquitectura:-Base-de-datos-(estructura)
 [dsg]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Dise%C3%B1o
 [dsg-svr]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Dise%C3%B1o:-Servidor-Flask
 [dsg-svr-api]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Dise%C3%B1o:-Servidor-Flask-(API)
@@ -75,7 +66,5 @@
 [dsg-svr-log]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Dise%C3%B1o:-Servidor-Flask-(Log-de-aplicaci%C3%B3n)
 [dsg-svr-log2]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Dise%C3%B1o:-Servidor-Flask-(Log-de-eventos)
 [dsg-svr-sta]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Dise%C3%B1o:-Servidor-Flask-(Estad%C3%ADsticas)
-[dsg-db-ccl]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Dise%C3%B1o:-Bases-de-datos-(Collections)
-[dsg-db-doc]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Dise%C3%B1o:-Bases-de-datos-(Tipos-de-documentos)
 [open-api]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AppServer/blob/develop/openapi3_0/openapi3_0.yaml
 [swagger-ui]: https://fiuba-qa-7599-cs-app-server.herokuapp.com/api/v1/swagger-ui/
