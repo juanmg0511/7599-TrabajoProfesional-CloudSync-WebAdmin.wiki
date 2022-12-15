@@ -66,5 +66,3 @@
 [dsg-svr-log]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Dise%C3%B1o:-Servidor-Flask-(Log-de-aplicaci%C3%B3n)
 [dsg-svr-log2]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Dise%C3%B1o:-Servidor-Flask-(Log-de-eventos)
 [dsg-svr-sta]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Dise%C3%B1o:-Servidor-Flask-(Estad%C3%ADsticas)
-[open-api]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AppServer/blob/develop/openapi3_0/openapi3_0.yaml
-[swagger-ui]: https://fiuba-qa-7599-cs-app-server.herokuapp.com/api/v1/swagger-ui/
