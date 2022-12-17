@@ -1,10 +1,10 @@
 Para realizar el deploy local del ambiente deberán seguirse estos pasos:
 
-1. Clonar el repositorio de GitHub a un directorio, por ejemplo: `~/7599-TrabajoProfesional-CloudSync-AppServer`
+1. Clonar el repositorio de GitHub a un directorio, por ejemplo: `~/7599-TrabajoProfesional-CloudSync-Web`
 
-2. Verificar la existencia de los archivos, en el ​root​:
-    1. `Dockerfile`
-    2. `docker-compose.yml`
-    3. `Requirements.txt`
+2. Navegar al directorio `cloudsync-web-admin`
 
-3. En el directorio seleccionado en el primer punto, ejecutar el comando: `docker-compose build`
+3. Verificar la existencia de los archivos, en el ​root​:
+    1. `package.json`
+
+4. En el directorio seleccionado en el punto 3, ejecutar el comando: `npm install`
