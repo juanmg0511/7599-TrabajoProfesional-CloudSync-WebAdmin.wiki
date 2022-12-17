@@ -3,13 +3,9 @@
 ### [Instalación][adm-in]
 * [Requisitos previos][adm-in-rp]
 * [Deploy local][adm-in-dl]
-* [Uso de setuptools][adm-in-st]
 ### [Configuración][conf]
-* [Configuraciones propias de Compose][adm-conf-cp]
 * [Variables de entorno][adm-conf-ve]
-* [Configuración de Gunicorn][adm-conf-cg]
-* [Condiciones de inicialización][adm-conf-in]
-* [Servidor Nginx]
+* [Servidor Nginx][#]
 ### Ejecución
 * [Ejecución local][adm-ej-el]
 ## [Arquitectura][arq]
@@ -35,7 +31,6 @@
 [adm-in]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Administraci%C3%B3n:-Instalaci%C3%B3n
 [adm-in-rp]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Administraci%C3%B3n:-Instalaci%C3%B3n-(requisitos-previos)
 [adm-in-dl]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Administraci%C3%B3n:-Instalaci%C3%B3n-(deploy-local)
-[adm-in-st]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Administraci%C3%B3n:-Instalaci%C3%B3n-(uso-de-setuptools)
 [conf]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Administraci%C3%B3n:-Configuraci%C3%B3n
 [adm-conf-cp]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Administración:-Configuración-(configuraciones-propias-de-Compose)
 [adm-conf-ve]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Administración:-Configuración-(variables-de-entorno)
