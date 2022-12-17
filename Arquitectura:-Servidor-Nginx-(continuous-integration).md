@@ -11,3 +11,11 @@ https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/blob/de
 Un punto interesante que difiere de la configuración de los servidores de *backend*, es que al tratarse de archivos estáticos, los valores de ambiente y URL del AppServer deben configurarse en tiempo de build, desde variables de entorno, en vez de ser tomados directamente de variables definidas en Heroku. Por lo tanto, durante la ejecución del *pipeline* mediante Travis, se asignan esto valores, como se muestra a continuación:
 
 `docker build build-arg envid="$ENVID_PROD" build-arg appurl="$APPURL_PROD" -t juanmg0511/7599-trabajoprofesional-cloudsync-webadmin:production .;`
+
+El [Dockerfile](https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/blob/develop/Dockerfile) utilizado para la WebAdmin posee 3 etapas:
+
+- Base (instala dependencias copia todo el ambiente)
+- Build (lee las variables de entorno y genera el build)
+- Producción (copia los archivos estáticos y la configuración del paso anterior sobre una imagen oficial de Alpine/Nginx)
+
+Luego de ejecutarse, nos deja con una imagen final lista para el deploy a Heroku.
