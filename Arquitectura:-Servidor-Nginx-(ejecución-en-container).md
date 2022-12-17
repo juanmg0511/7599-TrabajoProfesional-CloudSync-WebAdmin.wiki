@@ -1,7 +1,11 @@
-Para encarar el testing, se realizaron test unitarios y de integración mediante la biblioteca ​**unittest** de Python. Dichos test se pueden correr en el ambiente de desarrollo local, ya que están incluidos en el source del proyecto.
+El front end del AppServer ejecuta ​dockerizado, utilizando en ambos ambientes 2 worker processes de Gunicorn, en el antiguo plan ​Free de Heroku (Eco Dynos). La cantidad de workers es parametrizable mediante una variable de entorno, y se configuró de acuerdo a lo recomendado por la documentación de la plataforma. Se puede consultar en:
 
-En el caso del AppServer, se cuenta con 104 tests, que cubren la mayoría de la funcionalidad de todos los endpoints del servidor, considerando también algunos flujos completos. En este caso, dado que el servidor interactúa con el AuthServer, fue necesario _mockear_ este último, mediante el uso de _mock_, presente en la biblioteca _unittest_ de Python.
+https://devcenter.heroku.com/articles/python-gunicorn#basic-configuration
 
-Adicionalmente, se construyó una *collection* de **Postman**, que permite probar en forma completa la funcionalidad del servidor. La misma puede descargarse del repositorio:
+Para evitar que la aplicación “duerma” luego de 30 minutos de inactividad, se utiliza la aplicación Kaffeine, que pinguea el servidor en forma sincrónica, con una frecuencia de 1 hora:
 
-https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AppServer/tree/develop/tests/postman
+https://kaffeine.herokuapp.com/
+
+A fin de cumplir con el requisito de que la aplicación duerma 6hs por día, se configuró en dicha aplicación que ese período ocurra durante la madrugada.
+
+En términos de recursos, el AppServer cuenta en ambas instancias con 512MB de ram y 1 dyno, tal como especifica el ​tier​ más básico de Heroku. Adicionalmente, se cuenta con 1000hs de ejecución por mes disponibles para todas las aplicaciones configuradas.
