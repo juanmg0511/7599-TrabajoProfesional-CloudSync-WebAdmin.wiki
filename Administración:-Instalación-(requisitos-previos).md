@@ -3,7 +3,7 @@ Para poder comenzar, se necesitará navegar al repositorio de GitHub donde se en
 
 Los requisitos previos para el ​**deploy**​ son los siguientes:
 1. Contar con Node.js instalado en el equipo:
-    1. Node.js v18 LTS o superior.
+    1. Node.js v18 o superior.
     2. Un browser moderno, por ejemplo Google Chrome v108 o superior.
     3. Para trabajar con el código, el editor de preferencia, por ejemplo VS Code v1.17 o superior.
 
