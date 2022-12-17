@@ -1,21 +1,12 @@
-Estas configuraciones se realizarán sobre el siguiente archivo, localizado en el root del directorio de instalación:
+Existen dos parámetros configurables para la WebAdmin. Estos tienen que ver con la identificación del ambiente en el que correrá el sitio, y la URL para acceder al AppServer.
 
-`docker-compose.yml`
+Dichos parámetros deben existir como variables de entorno, del tipo *REACT_APP_*, que asignan su valor automáticamente al realizar el *build* del sitio. En el caso del ambiente de desarrollo, se utilizan las configuraciones default, modificando el siguiente archivo, localizado en el path indicado, partiendo del directorio de instalación:
+
+`cloudsync-web-admin/src/config.js`
 
 En la tabla expuesta a continuación pueden consultarse todos los valores configurables.
 
 | Clave | Valor default | Descripción |
 | --- | --- | --- |
-| GUNICORN_LOG_LEVEL | debug | El nivel de log a usar por Gunicorn: "debug", "info", "warning", "error", "critical". |
-| GUNICORN_WORKERS | 4 | Cantidad de workers a utilizar por Gunicorn para ejecutar las tareas. |
-| APP_PORT | 8000 | El puerto que utilizará Gunicorn en el container donde ejecuta. |
-| USERNAME_MAX_LENGTH | 64 | Longitud maxima para nombres de usuarios. |
-| PRUNE_INTERVAL_STATS_SECONDS | 120 | El intervalo de tiempo en segundos entre ejecuciones de la tarea programada que limpia pedidos de recuperación de contraseña vencidas y registros estadísticas viejos. |
-| STATS_DAYS_TO_KEEP | 30 | La cantidad de días de registros de estadísticas históricos a mantener. |
-| API_AUTH_CLIENT_ID | ef00a570-7cfc-4638-8cad-d085fd98b6e3 | API key del AuthServer. |
-| API_AUTH_CLIENT_URL | http://127.0.0.1:81 | URL del AuthServer. |
-| API_AUTH_CLIENT_PATH | api | API path del AuthServer. |
-| API_AUTH_CLIENT_VERSION | v1 | API version del AuthServer. |
-| PAGE_MAX_SIZE | 100 | Tamaño máximo de pagina para la devolución de resultados. |
-| CORS_ALLOWED_ORIGINS | "*" | Origenes habilitados en CORS: Lista en formato CSV o "*" para habilitar cualquier origen. |
-| TALISMAN_FORCE_HTTPS | "False" | Configuracion de Talisman respecto a HTTPS. |
+| REACT_APP_ENV | DEV | El ambiente en el que se correrá el sitio. Puede ser 'DEV', 'QA' o 'PROD'. |
+| REACT_APP_APPSERVER_BASE_URL | http://127.0.0.1:80 | URL base del AppServer. |
