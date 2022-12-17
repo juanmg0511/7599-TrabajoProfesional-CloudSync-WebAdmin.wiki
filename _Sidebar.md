@@ -3,7 +3,7 @@
 ### [Instalación][adm-in]
 * [Requisitos previos][adm-in-rp]
 * [Deploy local][adm-in-dl]
-### [Configuración][conf]
+### [Configuración]
 * [Variables de entorno][adm-conf-ve]
 * [Servidor Nginx][adm-conf-ngx]
 ### Ejecución
@@ -29,7 +29,6 @@
 [adm-in]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Administraci%C3%B3n:-Instalaci%C3%B3n
 [adm-in-rp]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Administraci%C3%B3n:-Instalaci%C3%B3n-(requisitos-previos)
 [adm-in-dl]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Administraci%C3%B3n:-Instalaci%C3%B3n-(deploy-local)
-[conf]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Administraci%C3%B3n:-Configuraci%C3%B3n
 [adm-conf-ve]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Administración:-Configuración-(variables-de-entorno)
 [adm-conf-ngx]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Administraci%C3%B3n:-Configuraci%C3%B3n-(Servidor-Nginx)
 [adm-ej-el]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Administración:-Ejecución-(ejecución-local)
