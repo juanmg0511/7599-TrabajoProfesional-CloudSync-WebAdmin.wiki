@@ -8,7 +8,7 @@
 ### Ejecución
 * [Ejecución local][adm-ej-el]
 ## [Arquitectura][arq]
-### [Servidor Nginx][arq-svr]
+### Servidor Nginx
 * [Consideraciones generales][arq-cg]
 * [Continuous integration][arq-cg-ci]
 * [Ejecución en container][arq-svr-ec]
