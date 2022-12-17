@@ -3,4 +3,4 @@ Para la WebAdmin, se cuenta con 2 _​deploy_ en la nube de Heroku, uno para qa 
 __PR:__ https://fiuba-pr-7599-cs-web-admin.herokuapp.com/   
 __QA:__ https://fiuba-qa-7599-cs-web-admin.herokuapp.com/
 
-La WebAdmin está compuesta por un container que consiste en una aplicación __​React__ corriendo sobre __​Nginx__, proveyendo acceso a la administración de todas las entidades manejadas por la plataforma, permitiendo crear, modificar y eliminar registros. Adicionalmente permite visualizar estadísticas de uso de la solución, los logs de peticiones de ambos servidores y servir una página pública para que los usuarios puedan efectuar el *reseteo de su contraseña.
+La WebAdmin está compuesta por un container que consiste en una aplicación __​React__ corriendo sobre __​Nginx__, proveyendo acceso a la administración de todas las entidades manejadas por la plataforma, permitiendo crear, modificar y eliminar registros. Adicionalmente permite visualizar estadísticas de uso de la solución, los logs de peticiones de ambos servidores y servir una página pública para que los usuarios puedan efectuar el *reseteo* de su contraseña.
