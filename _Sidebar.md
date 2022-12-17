@@ -40,7 +40,7 @@
 [arq-cg-cfg]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Arquitectura:-Consideraciones-generales-(configuraci%C3%B3n)
 [arq-cg-ci]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Arquitectura:-Consideraciones-generales-(continuous-integration)
 [arq-cg-dev]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Arquitectura:-Consideraciones-generales-(ambiente-de-desarrollo)
-[arq-svr]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Arquitectura:-Servidor-Flask
+[arq-svr]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Arquitectura:-Servidor-Nginx
 [arq-svr-tst]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Arquitectura:-Servidor-Nginx-(testing)
 [arq-svr-cvg]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Arquitectura:-Servidor-Nginx-(code-coverage)
 [arq-svr-str]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Arquitectura:-Servidor-Nginx-(estructura-del-proyecto)
