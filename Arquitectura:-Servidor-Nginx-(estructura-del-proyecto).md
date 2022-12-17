@@ -119,7 +119,8 @@ Su estructura es:
 │       └── webapi
 │           └── index.js
 ├── docs
-│   └── CloudSync.WebAdmin.v1.00.dev.diagram.drawio.png
+│   ├── CloudSync.WebAdmin.v1.00.dev.diagram.drawio.png
+│   └── CloudSync.WebAdmin.v1.00.docker.diagram.drawio.png
 └── icons
     ├── favicon-cs-dev.ico
     ├── favicon-cs-prod.ico
