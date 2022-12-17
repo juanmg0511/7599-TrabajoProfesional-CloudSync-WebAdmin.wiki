@@ -28,7 +28,7 @@ Es importante contar con un AppServer y AuthServer levantados y comunicados para
 
 Lo cual levantará esta versión localmente, con las mismas condiciones que las del servidor de desarrollo. Esquemáticamente, a nivel ambiente, el resultado obtenido será:
 
-![alt text](https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AppServer/blob/develop/docs/CloudSync.WebAdmin.v1.00.dev.diagram.drawio.png "Esquema ambiente de desarrollo")
+![alt text](https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/blob/develop/docs/CloudSync.WebAdmin.v1.00.dev.diagram.drawio.png "Esquema ambiente de desarrollo")
 
 Es decir que se tendrá una copia del sitio corriendo sobre el host en forma nativa en el puerto 3000, utilizando el servidor de desarrollo de React. Los desarrolladores podrán trabajar en el mismo equipo, o conectarse desde otros equipos en la red para realizar sus tareas.  
 
