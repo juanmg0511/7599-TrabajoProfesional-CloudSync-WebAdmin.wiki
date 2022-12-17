@@ -1,3 +1,7 @@
+A grandes rasgos, la arquitectura de la WebAdmin puede resumirse mediante el siguiente esquema:
+
+![alt text](https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AppServer/blob/develop/docs/CloudSync.AppServer.v1.00.diagram.drawio.png "Esquema arquitectura WebAdmin")
+
 Para la WebAdmin, se cuenta con 2 _​deploy_ en la nube de Heroku, uno para qa y otro con fines productivos. Las URL de ambos son:
 
 __PR:__ https://fiuba-pr-7599-cs-web-admin.herokuapp.com/   
