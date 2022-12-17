@@ -7,4 +7,4 @@ Para realizar el deploy local del ambiente deberán seguirse estos pasos:
 3. Verificar la existencia de los archivos, en el ​root​:
     1. `package.json`
 
-4. En el directorio seleccionado en el punto 3, ejecutar el comando: `npm install`
+4. En el directorio seleccionado en el punto 2, ejecutar el comando: `npm install`
