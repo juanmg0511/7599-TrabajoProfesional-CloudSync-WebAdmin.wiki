@@ -45,4 +45,4 @@
 [arq-svr-cvg]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Arquitectura:-Servidor-Nginx-(code-coverage)
 [arq-svr-str]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Arquitectura:-Servidor-Nginx-(estructura-del-proyecto)
 [dsg]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Dise%C3%B1o
-[dsg-svr]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Dise%C3%B1o:-Servidor-Flask
+[dsg-svr]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Dise%C3%B1o:-Sitio-Web
