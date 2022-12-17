@@ -14,8 +14,8 @@ Un punto interesante que difiere de la configuración de los servidores de *back
 
 El [Dockerfile](https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/blob/develop/Dockerfile) utilizado para la WebAdmin posee 3 etapas:
 
-- Base (instala dependencias copia todo el ambiente)
-- Build (lee las variables de entorno y genera el build)
-- Producción (copia los archivos estáticos y la configuración del paso anterior sobre una imagen oficial de Alpine/Nginx)
+- Base (instala dependencias copia todo el ambiente).
+- Build (lee las variables de entorno y genera el build).
+- Producción (copia los archivos estáticos y la configuración del paso anterior sobre una imagen oficial de Alpine/Nginx).
 
 Luego de ejecutarse, nos deja con una imagen final lista para el deploy a Heroku.
