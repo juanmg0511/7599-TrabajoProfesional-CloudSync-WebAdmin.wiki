@@ -3,7 +3,7 @@
 ### [Instalación][adm-in]
 * [Requisitos previos][adm-in-rp]
 * [Deploy local][adm-in-dl]
-### [Configuración]
+### Configuración
 * [Variables de entorno][adm-conf-ve]
 * [Servidor Nginx][adm-conf-ngx]
 ### Ejecución
