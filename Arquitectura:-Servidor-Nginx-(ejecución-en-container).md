@@ -2,6 +2,36 @@ En su deploy en la nube, la WebAdmin ejecuta ​dockerizada, sobre un servidor N
 
 https://devcenter.heroku.com/articles/node-best-practices
 
+Adicionalmente, se cuenta con un config file *custom* para el server, que se reproduce a continuación:
+
+```
+server {
+  
+  listen '${PORT}';
+
+  location / {
+    root   /usr/share/nginx/html;
+    index  index.html index.htm;
+
+    # to redirect all the requests to index.html, 
+    # useful when you are using react-router
+
+    try_files $uri /index.html; 
+  }
+
+  error_page   500 502 503 504  /50x.html;
+
+  location = /50x.html {
+    root   /usr/share/nginx/html;
+  }
+
+}
+```
+
+Como se puede ver, el puerto en el que escucha el servidor se encuentra parametrizado, esto se debe a que Heroku lo cambia en forma *random* al ejecutar el container. Por lo tanto, es necesario cambiarlo cada vez, eso se logra cambiando el comando de inicialización del container en el [Dockerfile](https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/blob/develop/Dockerfile), de la siguiente manera:
+
+`CMD ["/bin/sh" , "-c" , "envsubst \\$PORT < /etc/nginx/conf.d/default.conf.template > /etc/nginx/conf.d/default.conf && exec nginx -g 'daemon off;'"]`
+
 Para evitar que la aplicación “duerma” luego de 30 minutos de inactividad, se utiliza la aplicación Kaffeine, que pinguea el servidor en forma sincrónica, con una frecuencia de 1 hora:
 
 https://kaffeine.herokuapp.com/
