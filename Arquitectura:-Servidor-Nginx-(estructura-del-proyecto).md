@@ -136,5 +136,5 @@ Su estructura es:
     ├── signet-cs-prod.svg
     └── signet-cs-qa.svg
 
-37 directories, 87 files
+37 directories, 88 files
 ```
