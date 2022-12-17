@@ -17,12 +17,12 @@
 * [Estructura del proyecto][arq-svr-str]
 ## [Diseño][dsg]
 ### [Sitio Web][dsg-svr]
-* [Template CoreUI][#]
-* [Redux][#]
-* [Router][#]
-* [Sesiones][#]
-* [Web API][#]
-* [Vistas][#]
+* [Template CoreUI][dsg-svr-tp]
+* [Redux][rd]
+* [Router][rt]
+* [Sesiones][se]
+* [Web API][wa]
+* [Vistas][vw]
 
 [#]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Home
 [adm]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Administraci%C3%B3n
