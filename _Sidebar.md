@@ -8,9 +8,9 @@
 ### Ejecución
 * [Ejecución local][adm-ej-el]
 ## [Arquitectura][arq]
+### [Servidor Nginx][arq-svr]
 * [Consideraciones generales][arq-cg]
 * [Continuous integration][arq-cg-ci]
-### [Servidor Nginx][arq-svr]
 * [Ejecución en container][arq-svr-ec]
 * [Estructura del proyecto][arq-svr-str]
 ## [Diseño][dsg]
