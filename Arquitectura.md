@@ -1,1 +1,1 @@
-En esta sección se describe la arquitectura del AppServer, tomando como base el ​deploy en el ambiente productivo, hosteado en Heroku.
+En esta sección se describe la arquitectura de la WebAdmin, tomando como base el ​deploy en el ambiente productivo, hosteado en Heroku.
