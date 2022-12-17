@@ -1,6 +1,6 @@
 # [Home][#]
 ## [Administración][adm]
-### [Instalación][adm-in]
+### Instalación
 * [Requisitos previos][adm-in-rp]
 * [Deploy local][adm-in-dl]
 ### Configuración
@@ -26,7 +26,6 @@
 
 [#]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Home
 [adm]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Administraci%C3%B3n
-[adm-in]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Administraci%C3%B3n:-Instalaci%C3%B3n
 [adm-in-rp]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Administraci%C3%B3n:-Instalaci%C3%B3n-(requisitos-previos)
 [adm-in-dl]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Administraci%C3%B3n:-Instalaci%C3%B3n-(deploy-local)
 [adm-conf-ve]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Administración:-Configuración-(variables-de-entorno)
