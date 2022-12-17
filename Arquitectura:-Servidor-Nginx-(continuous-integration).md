@@ -3,7 +3,7 @@ En su despliegue en la nube, el proyecto está configurado con Continuous Integr
 Dicha plataforma es la encargada de realizar la ejecución de pruebas, subir la imagen dockerizada del proyecto a docker.io y hacer el ​deploy a Heroku, para los dos ambientes disponibles, qa y producción.
 
 Los resultados de las distintas corridas pueden consultarse en:
-https://travis-ci.com/github/juanmg0511/7599-TrabajoProfesional-CloudSync-AppServer
+https://travis-ci.com/github/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin
 
 La configuración de travis se encuentra disponible en el repositorio, en la URL:
-https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-AppServer/blob/develop/.travis.yml
+https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/blob/develop/.travis.yml
