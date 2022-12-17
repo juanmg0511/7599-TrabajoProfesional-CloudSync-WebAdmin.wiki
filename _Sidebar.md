@@ -8,9 +8,8 @@
 ### Ejecución
 * [Ejecución local][adm-ej-el]
 ## [Arquitectura][arq]
-### [Consideraciones generales][arq-cg]
+* [Consideraciones generales][arq-cg]
 * [Continuous integration][arq-cg-ci]
-* [Ambiente de desarrollo][arq-cg-dev]
 ### [Servidor Nginx][arq-svr]
 * [Ejecución en container][arq-svr-ec]
 * [Estructura del proyecto][arq-svr-str]
@@ -32,7 +31,6 @@
 [arq]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Arquitectura
 [arq-cg]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Arquitectura:-Consideraciones-generales
 [arq-cg-ci]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Arquitectura:-Consideraciones-generales-(continuous-integration)
-[arq-cg-dev]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Arquitectura:-Consideraciones-generales-(ambiente-de-desarrollo)
 [arq-svr]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Arquitectura:-Servidor-Nginx
 [arq-svr-ec]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Arquitectura:-Servidor-Nginx-(ejecuci%C3%B3n-en-container)
 [arq-svr-str]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Arquitectura:-Servidor-Nginx-(estructura-del-proyecto)
