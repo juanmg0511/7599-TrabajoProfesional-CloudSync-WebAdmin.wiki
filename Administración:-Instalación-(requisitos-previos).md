@@ -7,4 +7,4 @@ Los requisitos previos para el ​**deploy**​ son los siguientes:
     2. Un browser moderno, por ejemplo Google Chrome v108 o superior.
     3. Para trabajar con el código, el editor de preferencia, por ejemplo VS Code v1.17 o superior.
 
-**Nota​**: no existe un requerimiento fuerte de hardware o de sistema operativo, estos se ven satisfechos junto a Node.js.
+**Nota​**: no existe un requerimiento fuerte de hardware o de sistema operativo, estos se ven satisfechos junto a Node.js y el resto de los componentes mencionados. Si se destaca la necesidad de contar con más de 4GB de RAM para tareas de desarrollo.
