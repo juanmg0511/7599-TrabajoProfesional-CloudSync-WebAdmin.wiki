@@ -1,4 +1,4 @@
-Como se mencionó anteriormente, se cambió el router del template de HashRouter a BrowserRouter. Adicionalmente, fue necesario configurarlo para que incluya solamente las páginas necesarias y pueda distinguir entre páginas públicas y protegidas.
+Como se mencionó anteriormente, se cambió el router del template de HashRouter a **BrowserRouter**. Adicionalmente, fue necesario configurarlo para que incluya solamente las páginas utilizadas y pueda distinguir entre páginas públicas y protegidas.
 
 A continuación se exhibe el código desarrollado:
 
@@ -38,7 +38,7 @@ const PrivateRoute = () => {
 }
 ```
 
-Finalmente, para *desloguear* al usuario en el caso de una sesión vencida, se utilizó un *interceptor* de la biblioteca Axios: en caso que alguna consulta al serividor devuelva un error de sesión vencida, se cambia el estado a logout, lo que devuelve al usuario a la pantalla de login. Adicionalmente, se envía una notiificación (toast) para notificarlo de la situación:
+Finalmente, para *desloguear* al usuario en el caso de una sesión vencida, se utilizó un *interceptor* de la biblioteca [**Axios**](https://axios-http.com/docs/intro): en caso que alguna consulta al servidor devuelva un error de sesión vencida, se cambia el estado a logout, lo que devuelve al usuario a la pantalla de login. Adicionalmente, se envía una notificación (toast) para informarlo de la situación:
 
 ```
 axios.interceptors.response.use(
