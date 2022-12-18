@@ -1,23 +1,24 @@
-La API RESTful disponibilizada por el AppServer fue codificada en Python 3 en su totalidad, por lo que también utiliza las facilidades de Flask y muchos de los módulos adicionales que existen para dicho ​*micro framework*.
-
-En la siguiente tabla se presenta una lista de los paquetes más importantes utilizados por el AppServer:
+El sitio web disponibilizado por la WebAdmin fue codificado en React en su totalidad, por lo que utiliza los paquetes de este *framework*, sumados a los de CoreUI. En la siguiente tabla se presenta una lista de los paquetes más importantes utilizados por la WebAdmin:
 
 | Nombre | Versión utilizada | Propósito |
 | --- | --- | --- |
-| Flask | 1.1.2 | Framework base. |
-| Flask-Cors | 3.0.9 | Configuración de CORS (cross-origin resource sharing). |
-| Flask-Log-Request-ID | 0.10.1 | Captura de los request ID enviados en los *​headears*,​ de existir. |
-| Flask-PyMongo | 2.3.0 | Conexión a la base de datos. |
-| Flask-RESTful | 0.3.8 | Facilita la implementación de una API RESTful sobre Flask. |
-| Flask-Swagger-Ui | 4.11.1 | Disponibiliza la UI de Swagger en el servidor. |
-| Flask-Talisman | 1.0.0 | Permite la configuración de CSP en el servidor. |
-
-Asimismo, se destaca el uso los siguientes paquetes, no pertenecientes a Flask:
-
-| Nombre | Versión utilizada | Propósito |
-| --- | --- | --- |
-| APScheduler | 3.6.3 | Ejecución de las tareas programadas lanzadas por el servidor. |
-| coverage | 5.1 | Permite calcular el porcentaje de cobertura de código de los test unitarios y de integración. |
-| coveralls | 2.0.0 | Integración con la plataforma coveralls. |
-| gunicorn | 20.0.4 | Servidor web. |
-| python-usernames | 0.3.1 | Validación de nombres de usuario. |
+| react | 18.1.0 | Paquete base de React. |
+| react-dom | 18.1.0 | Punto de entrada al DOM, para React. |
+| react-https-redirect | 1.1.0 | Redirect a https de los requests recibidos. |
+| react-redux | 8.0.2 | Integración entre React y Redux. |
+| react-router-dom | 6.3.0 | Implementación de Browser Router. |
+| react-scripts | 5.0.1 | Utilizado por "Create React App". |
+| redux | 4.2.0 | Implementación de estados (UI/Sesiones). |
+| redux-persist | 6.0.0 | Implementación de store de estados. |
+| chart.js | 3.7.1 | Renderizado de gráficos en el dashboard. |
+| axios | 0.27.2 | Implementación de Web API. |
+| coveralls | 3.1.1 | Integración con Coveralls. |
+| @coreui/chartjs | 3.0.0 | Template de sitio y componentes de UI. |
+| @coreui/coreui | 4.1.5 | Template de sitio y componentes de UI. |
+| @coreui/icons | 2.1.0 | Template de sitio y componentes de UI. |
+| @coreui/icons-react | 2.1.0 | Template de sitio y componentes de UI. |
+| @coreui/react | 4.2.2 | Template de sitio y componentes de UI. |
+| @coreui/react-chartjs | 2.1.0 | Template de sitio y componentes de UI. |
+| @coreui/utils | 1.3.1 | Template de sitio y componentes de UI. |
+| @testing-library/jest-dom | 5.16.4 | Tests unitarios. |
+| @testing-library/react | 13.3.0 | Tests unitarios. |
