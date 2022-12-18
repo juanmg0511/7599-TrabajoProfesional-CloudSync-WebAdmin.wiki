@@ -18,7 +18,6 @@
 * [Template CoreUI][dsg-svr-tp]
 * [Redux][dsg-svr-rd]
 * [Router][dsg-svr-rt]
-* [Sesiones][dsg-svr-se]
 * [Web API][dsg-svr-wa]
 * [Vistas][dsg-svr-vw]
 
@@ -37,9 +36,8 @@
 [dsg]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Dise%C3%B1o
 [dsg-svr]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Dise%C3%B1o:-Sitio-Web
 [dsg-svr-tp]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Dise%C3%B1o:-Sitio-Web-(template-CoreUI)
-[dsg-svr-rd]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Dise%C3%B1o:-Sitio-Web-(Sesiones)
+[dsg-svr-rd]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Dise%C3%B1o:-Sitio-Web-(Redux)
 [dsg-svr-rt]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Dise%C3%B1o:-Sitio-Web-(Router)
-[dsg-svr-se]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Dise%C3%B1o:-Sitio-Web-(Sesiones)
 [dsg-svr-wa]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Dise%C3%B1o:-Sitio-Web-(Web-API)
 [dsg-svr-vw]: https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/wiki/Dise%C3%B1o:-Sitio-Web-(Vistas)
 
