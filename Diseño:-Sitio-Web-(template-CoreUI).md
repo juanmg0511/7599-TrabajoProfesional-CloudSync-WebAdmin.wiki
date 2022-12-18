@@ -10,4 +10,4 @@ Una vez estudiado el template, se procedió a integrarlo a la aplicación vacía
 - Se configuró el Router para un sitio con uso de login y sesiones.
 - Se corrigió un warning de *deprecación* de ReactDOM.
 
-Una vez finalizado el desarrollo, se eliminó todo el código perteneciente al template que no fue utilizado.
+Se *customizaron* adicionalmente muchos de los aspectos de UI del template, como por ejemplo en menú con el perfil del usuario. Una vez finalizado el desarrollo, se eliminó todo el código perteneciente al template que no fue utilizado.
