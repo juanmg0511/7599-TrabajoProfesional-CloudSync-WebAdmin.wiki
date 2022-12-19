@@ -68,3 +68,8 @@ Para diseñar estas páginas se tomó como ejemplo la página de "register" prop
 
 ### Consulta a los logs del servidor
 
+La WebAdmin provee la posibilidad de consultar el requestLog de ambos servidores mediante esta página, utilizando los endpoints `requestlog` y `requestlogauthserver` del AppServer. Si bien el endpoint permite hacer búsquedas muy específicas, se limitó esta página a la selección del server, un request-id y el rango de fecha está fijado a los últimos siete días. Estas condiciones se aclaran en el texto explicativo que se encuentra en el encabezado de la página.
+
+El control de búsqueda en sí posee una barra con los controles para realizar la búsqueda, y un área donde se muestra el resultado, en formato json *formatteado*, que originalmente al navegar a la página se encuentra vacío. 
+
+La idea es utilizar esta funcionalidad junto con los logs presentes en Heroku (o donde se encuentren *hosteados* los servidores) para hacer una búsqueda específica.
