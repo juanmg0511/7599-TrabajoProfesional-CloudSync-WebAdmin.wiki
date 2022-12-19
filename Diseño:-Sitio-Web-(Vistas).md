@@ -72,4 +72,4 @@ La WebAdmin provee la posibilidad de consultar el requestLog de ambos servidores
 
 El control de búsqueda en sí posee una barra con los controles para realizar la búsqueda, y un área donde se muestra el resultado, en formato json *formatteado*, que originalmente al navegar a la página se encuentra vacío. 
 
-La idea es utilizar esta funcionalidad junto con los logs presentes en Heroku (o donde se encuentren *hosteados* los servidores) para hacer una búsqueda específica.
+La idea es utilizar esta funcionalidad junto con los logs presentes en Heroku (o donde se encuentren *hosteados* los servidores) para hacer una búsqueda específica sobre la base de *requests*.
