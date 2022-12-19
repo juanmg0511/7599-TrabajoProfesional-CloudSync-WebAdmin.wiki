@@ -2,7 +2,7 @@ En esta sección se describen los componentes desarrollados para la aplicación,
 
 Adicionalmente se tratan otros aspectos de la solución que hacen al *look and feel*, como la implementación de los logos por ambiente.
 
-### Logos
+## Logos
 
 Se diseño un logo para la plataforma utilizando la herramienta de diseño vectorial [Inkscape](https://inkscape.org/es/). El mismo consiste del nombre "CloudSync" y de un gráfico con una nube mas un panel celeste de fondo.
 
@@ -26,11 +26,11 @@ A partir de estos iconos fueron creados los siguientes recursos, en sus tres var
 - Logos sin el texto, utilizados en pantallas angostas.
 - Favicons.
 
-### About
+## About
 
 Se incluyó asimismo una pantalla de "About...", localizada en el menú de usuario, que comenta el propósito del sitio, de la plataforma FIUBA CloudSync y lista a los autores. Esta pantalla es completamente estática, no posee lógica alguna y no realiza consultas al servidor. 
 
-### Dashboard
+## Dashboard
 
 Al ingresar al sitio, y cada vez que se navega a la *Home* del portal, el usuario podrá ver un dashboard con las estadísticas más importantes de la plataforma de los últimos 30 días. Esta funcionalidad fue desarrollada con CoreUI, que a su vez la implementa mediante [chart.js](https://www.chartjs.org), una popular biblioteca para realizar gráficos y visualizaciones.
 
@@ -52,7 +52,7 @@ Los datos son obtenidos de los endpoints `/stats` y `/statsauthserver` del AppSe
 
 Adicionalmente, en la parte superior de la página se muestran 4 cards con la cantidad total de cuentas de usuario, sesiones abiertas, registros totales de game progress y registros totales de highscores. Estas cards cuentan también con un link al listado correspondiente de estas entidades.
 
-### Listados de entidades
+## Listados de entidades
 
 La función más importante de la WebAdmin es el mantenimiento, mediante operaciones CRUD, de las entidades presentes en la plataforma. A tal efecto, existen en el sitio listados de las siguientes entidades:
 
@@ -74,9 +74,9 @@ Todas las operaciones sobre la tabla se realizan sin recargar la página, pero s
 
 Se aclara asimismo que la tabla provista por la biblioteca CoreUI carece totalmente de lógica, disponibilizando en su versión Pro una tabla más completa, por lo que todas las operaciones sobre los datos, más los controles de la tabla (como ser control de paginado) debieron ser implementados en forma *custom* para este desarrollo.
 
-### Creación, visualización y edición de entidades
+## Creación, visualización y edición de entidades
 
-### Páginas
+## Páginas
 
 Las páginas internas del portal son renderizadas sobre un *canvas* que forma parte del layout del *template*. Sin embargo, las páginas públicas se encuentran desarrolladas independientemente, ya que no cuentan con el contexto propio del *template*. Estas páginas son:
 
@@ -86,7 +86,7 @@ Las páginas internas del portal son renderizadas sobre un *canvas* que forma pa
 
 Para diseñar estas páginas se tomó como ejemplo la página de "register" proporcionada por el *template*, agregando logos, un footer y el botón de login con un spinner.
 
-### Consulta a los logs del servidor
+## Consulta a los logs del servidor
 
 La WebAdmin provee la posibilidad de consultar el requestLog de ambos servidores mediante esta página, utilizando los endpoints `requestlog` y `requestlogauthserver` del AppServer. Si bien el endpoint permite hacer búsquedas muy específicas, se limitó esta página a la selección del server, un request-id y el rango de fecha está fijado a los últimos siete días. Estas condiciones se aclaran en el texto explicativo que se encuentra en el encabezado de la página.
 
