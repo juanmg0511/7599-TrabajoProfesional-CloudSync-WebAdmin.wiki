@@ -4,9 +4,9 @@ Adicionalmente se tratan otros aspectos de la solución que hacen al *look and f
 
 ## Logos
 
-Se diseño un logo para la plataforma utilizando la herramienta de diseño vectorial [Inkscape](https://inkscape.org/es/). El mismo consiste del nombre "CloudSync" y de un gráfico con una nube mas un panel celeste de fondo.
+Se diseño un logo para la plataforma utilizando la herramienta de diseño vectorial [Inkscape](https://inkscape.org/es/). El mismo consiste del nombre "CloudSync" y de un gráfico con una nube más un panel celeste de fondo.
 
-Para poder distinguir entre ambientes en la WebAdmin, y que el usuario o desarrollador pueda distinguir fácilmente en cuál de estos ambientes se encuentra trabajando, se realizaron tres variantes, para los ambientes:
+Para poder distinguir entre ambientes en la WebAdmin, y que el usuario o desarrollador pueda visualizar fácilmente en cuál de estos ambientes se encuentra trabajando, se realizaron tres variantes, para los ambientes:
 
 - **Verde:** Desarrollo local.
 - **Naranja:** QA.
@@ -28,7 +28,7 @@ A partir de estos iconos fueron creados los siguientes recursos, en sus tres var
 
 ## About
 
-Se incluyó asimismo una pantalla de "About...", localizada en el menú de usuario, que comenta el propósito del sitio, de la plataforma FIUBA CloudSync y lista a los autores. Esta pantalla es completamente estática, no posee lógica alguna y no realiza consultas al servidor. 
+Se incluyó una pantalla de "About...", localizada en el menú de usuario, que comenta el propósito del sitio, de la plataforma FIUBA CloudSync y lista a los autores. Esta pantalla es completamente estática, no posee lógica alguna y no realiza consultas al servidor. 
 
 ## Dashboard
 
@@ -50,27 +50,27 @@ Los datos son obtenidos de los endpoints `/stats` y `/statsauthserver` del AppSe
 - **Error Codes**: API calls indicating an unsuccessful response.
   - Line chart contabilizando por día las ocurrencias de errores 400, 401, 404, 405, 500 y 503 en las respuestas de la API.
 
-Adicionalmente, en la parte superior de la página se muestran 4 cards con la cantidad total de cuentas de usuario, sesiones abiertas, registros totales de game progress y registros totales de highscores. Estas cards cuentan también con un link al listado correspondiente de estas entidades.
+Adicionalmente, en la parte superior de la página se muestran cuatro *cards* con la cantidad total de cuentas de usuario, sesiones abiertas, registros totales de game progress y registros totales de highscores. Estas *cards* cuentan también con un link al listado correspondiente de estas entidades.
 
 ## Listados de entidades
 
 La función más importante de la WebAdmin es el mantenimiento, mediante operaciones CRUD, de las entidades presentes en la plataforma. A tal efecto, existen en el sitio listados de las siguientes entidades:
 
-- Users & Sessions
+- **Users & Sessions**
   - Admin Users
   - Users
   - Sessions
   - Recovery
-- Game
+- **Game**
   - Game Progress
   - Highscores
 
-Todas estas páginas tienen la misma estructura básica, con un mensaje descriptivo de bienvenida, y una card donde se visualiza una barra con controles y la tabla de registros, que lista los elementos:
+Todas estas páginas tienen la misma estructura básica, con un mensaje descriptivo de bienvenida, y una *card* donde se visualiza una barra con controles y la tabla de registros, que lista los elementos:
 
-- El encabezado de la card contiene el título, los control de configuración (como mostrar cuentas cerradas), un campo para buscar por nombre de usuario y un botón para crear un nuevo registro.
-- En el cuerpo de la card cuenta con la tabla en sí, con sus controles de paginado (cantidad de resultados por página y página actual). La tabla se puede reordenar haciendo click sobre alguno de los encabezados, de a un registro por vez.
+- El encabezado de la *card* contiene el título, los controles de configuración (como mostrar cuentas cerradas), un campo para buscar por nombre de usuario y un botón para crear un nuevo registro.
+- En el cuerpo de la *card* cuenta con la tabla en sí, con sus controles de paginado (cantidad de resultados por página y página actual). La tabla se puede reordenar haciendo click sobre alguno de los encabezados, de a un registro por vez.
 
-Todas las operaciones sobre la tabla se realizan sin recargar la página, pero si se vuelven a consultar los registros al servidor dado que las operaciones de filtro, limite, reordenamiento y configuración ejecutan con llamadas a la API. Se tomó esta decisión, en vez de hacer todas estas operaciones *inplace*, debido a la alta cantidad de registros que podría llegar a haber. 
+Todas las operaciones sobre la tabla se realizan sin recargar la página, pero sí se vuelven a consultar los registros al servidor dado que las operaciones de filtro, limite, reordenamiento y configuración ejecutan con llamadas a la API. Se tomó esta decisión, en vez de hacer todas estas operaciones *inplace*, debido a la alta cantidad de registros que podría llegar a haber. 
 
 Se aclara asimismo que la tabla provista por la biblioteca CoreUI carece totalmente de lógica, disponibilizando en su versión Pro una tabla más completa, por lo que todas las operaciones sobre los datos, más los controles de la tabla (como ser control de paginado) debieron ser implementados en forma *custom* para este desarrollo.
 
