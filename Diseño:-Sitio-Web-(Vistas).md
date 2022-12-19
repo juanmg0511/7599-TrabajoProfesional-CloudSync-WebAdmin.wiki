@@ -88,13 +88,15 @@ Estos formularios se han diseñado desde cero con componentes provistos por Core
 
 ## Páginas
 
-Las páginas internas del portal son renderizadas sobre un *canvas* que forma parte del layout del *template*. Sin embargo, las páginas públicas se encuentran desarrolladas independientemente, ya que no cuentan con el contexto propio del *template*. Estas páginas son:
+Las páginas internas del portal son renderizadas sobre un *canvas* que forma parte del layout del *template*. Sin embargo, las páginas públicas se encuentran desarrolladas independientemente, ya que no cuentan con el contexto propio del *template*.
+
+Estas páginas son:
 
 - **Login:** es el punto de entrada al sitio, contiene solamente el formulario y el botón para inicial sesión. Si la sesión se vence, el usuario es siempre re-direccionado a esta página.
-- **Password reset:** es una página similar a la de login, pero se utiliza para resetear la contraseña de los usuarios, mediante el *token* que les es provisto por email al hacer un request.
-- **Error 404:** en caso de ingresar una URL inexistente, el usuario verá esta página, cuenta con un link que lo llevará al *login* en caso de no estar logueado, al *dashboard* en caso de estarlo.
+- **Password reset:** es una página similar a la de login, pero se utiliza para resetear la contraseña de los usuarios, mediante el *token* que les es provisto por e-mail al hacer un request.
+- **Error 404:** en caso de ingresar una URL inexistente, el usuario verá esta página, cuenta con un link que lo llevará al *login* en caso de no estar logueado, o al *dashboard* en caso de estarlo.
 
-Para diseñar estas páginas se tomó como ejemplo la página de "register" proporcionada por el *template*, agregando logos, un footer y el botón de login con un spinner.
+Para diseñar estas páginas se tomó como ejemplo la página de "register" proporcionada por el *template*, agregando logos, un footer y el botón de login con un *spinner*.
 
 ## Consulta a los logs del servidor
 
