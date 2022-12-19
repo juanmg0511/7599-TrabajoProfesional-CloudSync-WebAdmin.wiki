@@ -36,12 +36,21 @@ Al ingresar al sitio, y cada vez que se navega a la *Home* del portal, el usuari
 
 Los datos son obtenidos de los endpoints `/stats` y `/statsauthserver` del AppServer, y han sido divididos en las siguientes categorías:
 
-- User Stats: Key figures, users and admins.
-- Traffic & Performance: Sessions, response times and hits per endpoint.
-- API Activities: Actions related to Users, Game Progress and Highscores.
-- Error Codes: API calls indicating an unsuccessful response.
+- **User Stats**: Key figures, users and admins.
+  - Pie chart contabilizando las cuentas de usuario activas, activas utilizando servicio de login y cerradas.
+  - Pie chart contabilizando las cuentas de administrador activas y cerradas.
+- **Traffic & Performance**: Sessions, response times and hits per endpoint.
+  - Line chart contabilizando por día la cantidad de sesiones abiertas y cerradas.
+  - Line chart contabilizando por día el request que más tiempo tardó en resolverse, el que menos tardó, y el promedio.
+  - Bar chart contabilizando por día la cantidad de requests realizadas a los endpoints Adminusers, Users, Sessions, Recovery, Gameprogress y Highscores.
+- **API Activities**: Actions related to Users, Game Progress and Highscores.
+  - Line chart contabilizando por día las cuentas de usuario abiertas, cerradas y pedidos de recuperación de contraseña.
+  - Line chart contabilizando por día la cantidad de partidas salvadas y borradas.
+  - Line chart contabilizando por día la cantidad de highscores generados y borrados por día.
+- **Error Codes**: API calls indicating an unsuccessful response.
+  - Line chart contabilizando por día las ocurrencias de errores 400, 401, 404, 405, 500 y 503 en las respuestas de la API.
 
-
+Adicionalmente, en la parte superior de la página se muestran 4 cards con la cantidad total de cuentas de usuario, sesiones abiertas, registros totales de game progress y registros totales de highscores. Estas cards cuentan también con un link al listado correspondiente de estas entidades.
 
 ### Listados de entidades
 
