@@ -28,7 +28,16 @@ A partir de estos iconos fueron creados los siguientes recursos, en sus tres var
 
 ### About
 
+Se incluyó asimismo una pantalla de "About...", localizada en el menú de usuario, que comenta el propósito del sitio, de la plataforma FIUBA CloudSync y lista a los autores. Esta pantalla es completamente estática, no posee lógica alguna y no realiza consultas al servidor. 
+
 ### Dashboard
+
+Al ingresar al sitio, y cada vez que se navega a la *Home* del portal, el usuario podrá ver un dashboard con las estadísticas más importantes de la plataforma de los últimos 30 días. Esta funcionalidad fue desarrollada con CoreUI, que a su vez la implementa mediante [Chart.js](https://www.chartjs.org), una popular biblioteca para realizar gráficos y visualizaciones.
+
+Los datos son obtenidos de los endpoints `/stats` y `/statsauthserver` del AppServer, y han sido divididos en las siguientes categorías:
+
+| | | | 
+
 
 ### Listados de entidades
 
