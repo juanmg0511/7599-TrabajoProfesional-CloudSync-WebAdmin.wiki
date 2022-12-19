@@ -72,6 +72,8 @@ Todas estas páginas tienen la misma estructura básica, con un mensaje descript
 
 Todas las operaciones sobre la tabla se realizan sin recargar la página, pero si se vuelven a consultar los registros al servidor dado que las operaciones de filtro, limite, reordenamiento y configuración ejecutan con llamadas a la API. Se tomó esta decisión, en vez de hacer todas estas operaciones *inplace*, debido a la alta cantidad de registros que podría llegar a haber. 
 
+Se aclara asimismo que la tabla provista por la biblioteca CoreUI carece totalmente de lógica, disponibilizando en su versión Pro una tabla más completa, por lo que todas las operaciones sobre los datos, más los controles de la tabla (como ser control de paginado) debieron ser implementados en forma *custom* para este desarrollo.
+
 ### Creación, visualización y edición de entidades
 
 ### Páginas
