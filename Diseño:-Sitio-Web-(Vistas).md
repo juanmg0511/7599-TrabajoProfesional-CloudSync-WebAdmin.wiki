@@ -54,6 +54,24 @@ Adicionalmente, en la parte superior de la página se muestran 4 cards con la ca
 
 ### Listados de entidades
 
+La función más importante de la WebAdmin es el mantenimiento, mediante operaciones CRUD, de las entidades presentes en la plataforma. A tal efecto, existen en el sitio listados de las siguientes entidades:
+
+- Users & Sessions
+  - Admin Users
+  - Users
+  - Sessions
+  - Recovery
+- Game
+  - Game Progress
+  - Highscores
+
+Todas estas páginas tienen la misma estructura básica, con un mensaje descriptivo de bienvenida, y una card donde se visualiza una barra con controles y la tabla de registros, que lista los elementos:
+
+- El encabezado de la card contiene el título, los control de configuración (como mostrar cuentas cerradas), un campo para buscar por nombre de usuario y un botón para crear un nuevo registro.
+- En el cuerpo de la card cuenta con la tabla en sí, con sus controles de paginado (cantidad de resultados por página y página actual). La tabla se puede reordenar haciendo click sobre alguno de los encabezados, de a un registro por vez.
+
+Todas las operaciones sobre la tabla se realizan sin recargar la página, pero si se vuelven a consultar los registros al servidor dado que las operaciones de filtro, limite, reordenamiento y configuración ejecutan con llamadas a la API. Se tomó esta decisión, en vez de hacer todas estas operaciones *inplace*, debido a la alta cantidad de registros que podría llegar a haber. 
+
 ### Creación, visualización y edición de entidades
 
 ### Páginas
