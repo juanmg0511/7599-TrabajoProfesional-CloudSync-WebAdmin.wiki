@@ -5,8 +5,10 @@ Adicionalmente se tratan otros aspectos de la solución que hacen al *look and f
 ### Logos
 
 
-<img src="https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/blob/develop/icons/logo-cs-dev.svg" alt="DEV Logo" width="400px" />  
+<img src="https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/blob/develop/icons/logo-cs-dev.svg" alt="DEV Logo" width="400px" />
+<br />
 <img src="https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/blob/develop/icons/logo-cs-qa.svg" alt="QA Logo"width="400px" />  
+<br />
 <img src="https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/blob/develop/icons/logo-cs-prod.svg" alt="PROD Logo"width="400px" />  
 
 
