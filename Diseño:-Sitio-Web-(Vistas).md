@@ -5,7 +5,7 @@ Adicionalmente se tratan otros aspectos de la solución que hacen al *look and f
 ### Logos
 
 
-<img src="https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/blob/develop/icons/logo-cs-dev.svg" width="200" />
+<img src="https://github.com/juanmg0511/7599-TrabajoProfesional-CloudSync-WebAdmin/blob/develop/icons/logo-cs-dev.svg" width="400px" />
 
 
 
