@@ -36,7 +36,11 @@ Al ingresar al sitio, y cada vez que se navega a la *Home* del portal, el usuari
 
 Los datos son obtenidos de los endpoints `/stats` y `/statsauthserver` del AppServer, y han sido divididos en las siguientes categorías:
 
-| | | | 
+- User Stats: Key figures, users and admins.
+- Traffic & Performance: Sessions, response times and hits per endpoint.
+- API Activities: Actions related to Users, Game Progress and Highscores.
+- Error Codes: API calls indicating an unsuccessful response.
+
 
 
 ### Listados de entidades
