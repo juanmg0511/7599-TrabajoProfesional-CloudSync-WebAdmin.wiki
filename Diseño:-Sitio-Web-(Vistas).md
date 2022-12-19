@@ -74,7 +74,17 @@ Todas las operaciones sobre la tabla se realizan sin recargar la página, pero s
 
 Se aclara asimismo que la tabla provista por la biblioteca CoreUI carece totalmente de lógica, disponibilizando en su versión Pro una tabla más completa, por lo que todas las operaciones sobre los datos, más los controles de la tabla (como ser control de paginado) debieron ser implementados en forma *custom* para este desarrollo.
 
-## Creación, visualización y edición de entidades
+### Creación, visualización y edición de entidades
+
+Junto con el listado de las entidades mediante tablas, se crearon además formularios para habilitar la creación, visualización y edición de estos registros. Para una entidad, los tres formularios se implementaron en un solo archivo, con funcionalidad multi-modo. El modo activo se puede controlar mediante *querystring* para la creación, e internamente para la visualización y edición. Dado que este sitio es visitado solamente por administradores de la plataforma, no implica ningún riesgo de seguridad elegir esta estrategia.
+
+Los formularios presentan los campos a visualizar o completar, la validación es la nativa de HTML 5 mediante expresiones regulares. Los mensajes mostrados al usuario se envían mediante *toasts*. En el caso de las entidades relativas al juego, se muestran además textos descriptivos de los campos.
+
+Debajo de los formularios, se muestra una serie de botones con las acciones que permiten realizarse sobre el registro: en el caso de usuarios también existen botones para resetear la *password* y cambiar el *avatar*. Adicionalmente en estos registros, aparecen botones en color verde con atajos a los listados de entidades, ya filtrados para ese usuario, lo que navega a la página indicada (por ejemplo sessions) pre-aplicando el filtro de *username* al usuario desde el que se hizo la acción.
+
+Por último, en los formularios de administradores y usuarios se muestra un *avatar* con el estado de conexión: en el caso de administradores y si no se puede cargar el de algún usuario, se mostrará uno genérico (si pasa esto último se advertirá mediante un *toast*). Para los usuarios con un avatar válido, se mostrará la imagen recortada a un círculo, con el dato **RAW** en el formulario (puede ser base64 o una URL).
+
+Estos formularios se han diseñado desde cero con componentes provistos por CoreUI, y se ha verificado extensamente su comportamiento para asegurar *full responsiveness*.
 
 ## Páginas
 
